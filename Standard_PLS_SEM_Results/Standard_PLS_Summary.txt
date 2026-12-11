@@ -1,0 +1,30 @@
+
+Results from  package seminr (2.6.0)
+
+Path Coefficients:
+           RS    DI  SCCE    SCR  SCPT   LBC
+R^2     0.324 0.397 0.470  0.448 0.402 0.525
+AdjR^2  0.323 0.395 0.467  0.444 0.401 0.523
+BRI     0.569 0.630     .      .     .     .
+RS          .     . 0.380      .     .     .
+DI          .     . 0.387      .     .     .
+SCCE        .     .     .  0.603     .     .
+RV          .     .     .  0.116     .     .
+SCCE*RV     .     .     . -0.043     .     .
+SCR         .     .     .      . 0.634 0.482
+SCPT        .     .     .      .     . 0.316
+
+Reliability:
+        alpha  rhoA  rhoC   AVE
+BRI     0.878 0.886 0.911 0.671
+RS      0.819 0.820 0.873 0.580
+DI      0.875 0.877 0.909 0.667
+SCCE    0.838 0.839 0.885 0.606
+RV      0.835 0.852 0.889 0.667
+SCCE*RV 1.000 1.000 1.000 1.000
+SCR     0.834 0.836 0.883 0.604
+SCPT    0.867 0.867 0.904 0.653
+LBC     0.845 0.848 0.890 0.618
+
+Alpha, rhoA, and rhoC should exceed 0.7 while AVE should exceed 0.5
+
